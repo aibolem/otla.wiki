@@ -25,3 +25,13 @@ Spectrum users although may preffer other techniques for shorter loading times.
 
 /AdaptacionZx81.wiki /PreguntasFrecuentes.wiki /OtlaPlayer.wiki /ComoCargar.wiki /K7Zx.wiki /WavForms.wiki /LoadingLinks.wiki /ComoFunciona.wiki /AdjustTool.wiki /OtlaBuilder.wiki /SbbFormat.wiki /CuestionCompresion.wiki /ProyectoOtla.wiki /DefinicionAudio.wiki /HistoriaVersiones.wiki
 
+___
+___
+
+at elgoog:
+
+https://code.google.com/archive/p/otla/
+
+<img width="743" height="497" alt="image" src="https://github.com/user-attachments/assets/16b78663-53a8-445f-b329-df32414d454e" />
+
+
