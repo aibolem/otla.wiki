@@ -15,8 +15,13 @@ value. The ideal would be worth between -9 and 9. A value between -20 and 20 is 
 ideally should be similar values. The fourth and sixth numbers measure the dispersion. After setting the volume for optimal level of Vcc with the lower frequency test 
 signals (11kHz and 12kHz) the test with the higher frequencies will help choose the appropriate sampling frequency. If sampling is adequate, numbers third and fifth 
 will be between 0 and 1 . And they will be rather like those observed in an emulator. If the sampling frequency is not adequate, numbers will have no meaning. (Not all 
-emulators support the frequencies of 22KHz. Spectaculator Use, Klive .. for Spectrum, WINAP for CPC, OpenMSX for MSX, EightyOne for ZX81 manual de usuario para el 
-programa de ajuste Ajustar audio (volumen and frecuencia de muestreo) El objetivo de la herramienta de ajuste es determinar la frequiencia de muestro y volumenes 
+emulators support the frequencies of 22KHz. Spectaculator Use, Klive .. for Spectrum, WINAP for CPC, OpenMSX for MSX, EightyOne for ZX81 
+
+manual de usuario para el programa de ajuste 
+
+Ajustar audio (volumen and frecuencia de muestreo) 
+
+El objetivo de la herramienta de ajuste es determinar la frequiencia de muestro y volumenes 
 idóneos para una mejor carga a alta velocidad. Para las cargas a alta velocidad el sistema de audio debe soportar frecuencias de 11kHz y hasta 24kHz para las 
 velocidades más elevadas. Estas elevadas frecuencias son adimitidas sin problemas por los computadores de 8 bit (los modelos Amstrad parecen tener más dificultades) 
 Para hacer el ajuste se carga el programa de ajuste normalmente (para MSX utilizar LOAD"CAS:",R (no bload)). A continación se reproduce una señal de test deseada 
