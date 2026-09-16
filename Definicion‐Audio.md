@@ -1,4 +1,4 @@
-Audio Signal 
+[Audio Signal ](https://github.com/aibolem/otla/wiki/Definicion%E2%80%90Audio)
 
 The audio signals that handles the loading routine of ProyectoOtla are mono and with 44100 Hz or 48000 Hz sampling frequencies. It can be used diferents 
 waveforms, WavForms. Choosing the appropriate waveform when tryng to experience the highest rate of loading speed can be decisive. And signal has the following 
